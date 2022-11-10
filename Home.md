@@ -6,6 +6,7 @@ As indicated by its name, the devices regulates the amount of energy diverted to
 
 <img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator-scope-scaled.jpg" width=75% height=75%>
 
+<br/><br/>
 Work on the prototype started in 2020, and during 2021 the regulator was intensively tested and optimised. It builds heavily on the Regulator project as developed by Juraj Andrássy: [https://github.com/jandrassy/Regulator](https://github.com/jandrassy/Regulator).
 Check his version first – it provides many additional modules and functionalities that are not included in this version and is excellently set up.
 
@@ -15,7 +16,7 @@ In addition, a weather forecasting algorithm has been included to make use of th
 
 <img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator_closeup-new-scaled.jpg" width=50% height=50%>
 
-
+<br/><br/>
 Since 2022 the TA-Regulator has been put in active use (during the heating season).
 
 The TA-regulator uses off-the-shelve hardware components that are easy to find, while it is programmed in open-source Arduino code that runs on a MKR Zero board. The code is modular, making it possible to change or add specific functionality if you are at ease with the Arduino language.
