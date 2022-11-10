@@ -17,6 +17,7 @@ In addition, a weather forecasting algorithm has been included to make use of th
 <br/><br/>
 Since 2022 the TA-Regulator has been put in active use (during the heating season).
 
+
 The TA-regulator uses off-the-shelve hardware components that are easy to find, while it is programmed in open-source Arduino code that runs on a MKR Zero board. The code is modular, making it possible to change or add specific functionality if you are at ease with the Arduino language.
 
 Be warned: it is a rather complicated project, and works currently only with Fronius or SunSpec Modbus compatible inverters! If you are not a determined tech-enthusiast, you may be better served with a ready-to-go commercial solution.
