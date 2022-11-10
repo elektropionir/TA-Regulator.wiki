@@ -4,12 +4,10 @@ This is an energy diverter that helps **storing excess solar energy in a storage
 
 As indicated by its name, the devices regulates the amount of energy diverted to the thermal storage. It does so by controlling a 'dimmer' or TRIAC circuit. What this allows to do is let only a part of the 230V sine wave – and thus only part of the power – through to the load (storage heater, etc.). The circuit implemented in the TA-Regulator features a zero-crossing detection to do this 'cutting' of the sine wave in the most clean way, to avoid generating noise and interference on the grid. You can see the result of this in the image taken from the oscilloscope.
 
-<img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator-scope-scaled.jpg" width=50% height=50%>
+<img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator-scope-scaled.jpg" width=75% height=75%>
 
 Work on the prototype started in 2020, and during 2021 the regulator was intensively tested and optimised. It builds heavily on the Regulator project as developed by Juraj Andrássy: [https://github.com/jandrassy/Regulator](https://github.com/jandrassy/Regulator).
 Check his version first – it provides many additional modules and functionalities that are not included in this version and is excellently set up.
-
-<img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator-scope-scaled.jpg" width=75% height=75%>
 
 Where the TA-Regulator featured in this repository differs mainly from the Regulator setup, is that it can work under strict zero-export (0%) conditions. For this to work, another mechanism to assess the excess energy had to be established than reading the PV export from a smart meter: a small reference PV Solar panel, mounted next to the main array. PV power can be reading the short-cut current (Isc over a low-value power resistor) from the reference panel with the help of a DAC (digital to analog converter). After calibrating the data, the potential output of the PV array can be established, while data from the PV inverter tells what is actually generated. The difference between the two tells what is potentially available, but not captured – this power can now be 'regulated' towards a thermal storage.
 
