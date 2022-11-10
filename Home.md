@@ -3,7 +3,7 @@
 This is an energy diverter that helps **storing excess solar energy in a storage heater (“thermal battery”) or boiler**. This helps to enhance PV self-consumption (the amount of PV energy that is used directly “on the spot”) and allows prosumers to avoid unnecessary energy transfer into the distribution network (which you have to pay for), or in the case of zero-export to increase your PV production.
 
 As indicated by its name, the devices regulates the amount of energy diverted to the thermal storage. It does so by controlling a 'dimmer' or TRIAC circuit. What this allows to do is let only a part of the 230V sine wave – and thus only part of the power – through to the load (storage heater, etc.). The circuit implemented in the TA-Regulator features a zero-crossing detection to do this 'cutting' of the sine wave in the most clean way, to avoid generating noise and interference on the grid. You can see the result of this in the image taken from the oscilloscope.
-
+<br/><br/>
 <img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator-scope-scaled.jpg" width=75% height=75%>
 <br/><br/>
 Work on the prototype started in 2020, and during 2021 the regulator was intensively tested and optimised. It builds heavily on the Regulator project as developed by Juraj Andrássy: [https://github.com/jandrassy/Regulator](https://github.com/jandrassy/Regulator).
