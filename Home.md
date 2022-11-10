@@ -5,7 +5,6 @@ This is an energy diverter that helps **storing excess solar energy in a storage
 As indicated by its name, the devices regulates the amount of energy diverted to the thermal storage. It does so by controlling a 'dimmer' or TRIAC circuit. What this allows to do is let only a part of the 230V sine wave – and thus only part of the power – through to the load (storage heater, etc.). The circuit implemented in the TA-Regulator features a zero-crossing detection to do this 'cutting' of the sine wave in the most clean way, to avoid generating noise and interference on the grid. You can see the result of this in the image taken from the oscilloscope.
 
 <img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator-scope-scaled.jpg" width=75% height=75%>
-
 <br/><br/>
 Work on the prototype started in 2020, and during 2021 the regulator was intensively tested and optimised. It builds heavily on the Regulator project as developed by Juraj Andrássy: [https://github.com/jandrassy/Regulator](https://github.com/jandrassy/Regulator).
 Check his version first – it provides many additional modules and functionalities that are not included in this version and is excellently set up.
@@ -15,7 +14,6 @@ Where the TA-Regulator featured in this repository differs mainly from the Regul
 In addition, a weather forecasting algorithm has been included to make use of the possibility to supplement PV energy with low-tariff (night time) electricity in the winter. During winter time solar irradiance is rather low and there's chance of 'disruptions' like fog or snow, while the need for heating is high. With the weather prediction algorithm, the TA-Regulator looks at the forecasted weather and sets a night time pre-charge depending on the expected degree of sun. The algorithm is based on the Zambretti forecaster (1905), that in conjunction with a barometer can achieve over 90% accuracy for 12 hour forecasts. To read the barometric pressure, a temperature/pressure sensor (BME280) is used.
 
 <img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator_closeup-new-scaled.jpg" width=50% height=50%>
-
 <br/><br/>
 Since 2022 the TA-Regulator has been put in active use (during the heating season).
 
