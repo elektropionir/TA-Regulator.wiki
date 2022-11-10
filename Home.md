@@ -6,7 +6,8 @@ As indicated by its name, the devices regulates the amount of energy diverted to
 
 <img src="https://elektropionir.rs/wp-content/uploads/2022/11/TA-regulator-scope-scaled.jpg" width=75% height=75%>
 <br>
-Work on the prototype started in 2020, and during 2021 the regulator was intensively tested and optimised. It builds heavily on the Regulator project as developed by Juraj Andrássy: [https://github.com/jandrassy/Regulator](https://github.com/jandrassy/Regulator).
+Work on the prototype started in 2020, and during 2021 the regulator was intensively tested and optimised. It builds heavily on the Regulator project as developed by Juraj Andrássy:
+[https://github.com/jandrassy/Regulator](https://github.com/jandrassy/Regulator).
 Check his version first – it provides many additional modules and functionalities that are not included in this version and is excellently set up.
 
 Where the TA-Regulator featured in this repository differs mainly from the Regulator setup, is that it can work under strict zero-export (0%) conditions. For this to work, another mechanism to assess the excess energy had to be established than reading the PV export from a smart meter: a small reference PV Solar panel, mounted next to the main array. PV power can be reading the short-cut current (Isc over a low-value power resistor) from the reference panel with the help of a DAC (digital to analog converter). After calibrating the data, the potential output of the PV array can be established, while data from the PV inverter tells what is actually generated. The difference between the two tells what is potentially available, but not captured – this power can now be 'regulated' towards a thermal storage.
