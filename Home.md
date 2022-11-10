@@ -10,6 +10,12 @@ Work on the prototype started in 2020, and during 2021 the regulator was intensi
 Check his version first – it provides many additional modules and functionalities that are not included in this version and is excellently set up.
 <br/><br/>
 Where the TA-Regulator featured in this repository differs mainly from the Regulator setup, is that it can work under strict zero-export (0%) conditions. For this to work, another mechanism to assess the excess energy had to be established than reading the PV export from a smart meter: a small reference PV Solar panel, mounted next to the main array. PV power can be reading the short-cut current (Isc over a low-value power resistor) from the reference panel with the help of a DAC (digital to analog converter). After calibrating the data, the potential output of the PV array can be established, while data from the PV inverter tells what is actually generated. The difference between the two tells what is potentially available, but not captured – this power can now be 'regulated' towards a thermal storage.
+
+https://elektropionir.rs/wp-content/uploads/2022/11/push-pull.jpg
+
+<br/><br/>
+<img src="https://elektropionir.rs/wp-content/uploads/2022/11/push-pull.jpg" width=75% height=75%>
+The regulation of the load is nearly perfectly matched to the available PV solar: high self-consumption.
 <br/><br/>
 In addition, a weather forecasting algorithm has been included to make use of the possibility to supplement PV energy with low-tariff (night time) electricity in the winter. During winter time solar irradiance is rather low and there's chance of 'disruptions' like fog or snow, while the need for heating is high. With the weather prediction algorithm, the TA-Regulator looks at the forecasted weather and sets a night time pre-charge depending on the expected degree of sun. The algorithm is based on the Zambretti forecaster (1905), that in conjunction with a barometer can achieve over 90% accuracy for 12 hour forecasts. To read the barometric pressure, a temperature/pressure sensor (BME280) is used.
 
